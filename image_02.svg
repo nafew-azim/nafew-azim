@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 328" width="100%">
+  <style>
+    .header-txt {
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      fill: #8B949E;
+    }
+    .code {
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      white-space: pre;
+    }
+    .prompt { fill: #00D9FF; font-weight: 700; }
+    .cmd { fill: #E6EDF3; }
+    .brace { fill: #6E7681; }
+    .key { fill: #38BDF8; }
+    .str { fill: #7EE787; }
+    .cursor {
+      fill: #00D9FF;
+      animation: blink 1.1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="898" height="326" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <path d="M 1 13 Q 1 1 13 1 L 887 1 Q 899 1 899 13 L 899 36 L 1 36 Z" fill="#161B22" />
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#1E293B" stroke-width="1" />
+
+  
+  <circle cx="22" cy="18.5" r="5.5" fill="#FF5F56" />
+  <circle cx="40" cy="18.5" r="5.5" fill="#FFBD2E" />
+  <circle cx="58" cy="18.5" r="5.5" fill="#27C93F" />
+  <text x="450" y="22.5" text-anchor="middle" class="header-txt">nafew@ai-lab — ~/profile.json</text>
+
+  
+  <text x="28" y="66" class="code"><tspan class="prompt">❯ </tspan><tspan class="cmd">cat ~/nafew_azim/profile.json</tspan></text>
+
+  <text x="28" y="94" class="code"><tspan class="brace">{</tspan></text>
+  <text x="28" y="116" class="code"><tspan class="key">  "role"</tspan><tspan class="brace">: </tspan><tspan class="str">"Machine Learning Engineer &amp; AI Researcher"</tspan><tspan class="brace">,</tspan></text>
+  <text x="28" y="138" class="code"><tspan class="key">  "location"</tspan><tspan class="brace">: </tspan><tspan class="str">"Dhaka, Bangladesh"</tspan><tspan class="brace">,</tspan></text>
+  <text x="28" y="160" class="code"><tspan class="key">  "education"</tspan><tspan class="brace">: [</tspan></text>
+  <text x="28" y="182" class="code"><tspan class="str">    "M.Sc. in CSE @ North South University (Research Track)"</tspan><tspan class="brace">,</tspan></text>
+  <text x="28" y="204" class="code"><tspan class="str">    "B.Sc. in CSE @ North South University (2022 – 2025)"</tspan></text>
+  <text x="28" y="226" class="code"><tspan class="brace">  ],</tspan></text>
+  <text x="28" y="248" class="code"><tspan class="key">  "research_focus"</tspan><tspan class="brace">: [</tspan><tspan class="str">"RL for LLM Optimization"</tspan><tspan class="brace">, </tspan><tspan class="str">"VLM Compression"</tspan><tspan class="brace">, </tspan><tspan class="str">"NLP &amp; Vision"</tspan><tspan class="brace">],</tspan></text>
+  <text x="28" y="270" class="code"><tspan class="key">  "applied_domains"</tspan><tspan class="brace">: [</tspan><tspan class="str">"Healthcare AI"</tspan><tspan class="brace">, </tspan><tspan class="str">"Financial ML"</tspan><tspan class="brace">, </tspan><tspan class="str">"Production AI Systems"</tspan><tspan class="brace">]</tspan></text>
+  <text x="28" y="292" class="code"><tspan class="brace">}</tspan></text>
+
+  <text x="28" y="314" class="code"><tspan class="prompt">❯ </tspan></text>
+  <rect x="46" y="302" width="9" height="15" rx="1.5" class="cursor" />
+</svg>
