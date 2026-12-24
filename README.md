@@ -1,126 +1,99 @@
 <div align="center">
 
-# Nafew Azim
+<img src="assets/hero.svg" width="100%" alt="Nafew Azim · Machine Learning Researcher">
 
-**Machine Learning Researcher · Efficient & Multimodal AI · Reinforcement Learning for LLMs**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=9FD8FF&center=true&vCenter=true&width=720&height=44&lines=RL-driven+compression+of+vision-language+models;Gray-box+steering+of+multimodal+models;LLM+pipelines+that+design+their+own+prompts;Privacy-preserving+transformers" alt="Research areas">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&height=50&lines=RL-driven+compression+of+vision-language+models;Self-optimising+LLM+pipelines;Privacy-preserving+transformers;ECCV+2026+%C2%B7+ACL+2026+%C2%B7+EMNLP+2025+%C2%B7+TMLR" alt="Research focus" />
-
-📍 Dhaka, Bangladesh &nbsp;|&nbsp; 📧 nafewazim101@gmail.com
-
-<img src="https://visitor-badge.laobi.icu/badge?page_id=NAFEW-AZIM.NAFEW-AZIM&" alt="Profile views" />
+<a href="mailto:nafewazim101@gmail.com"><img src="https://img.shields.io/badge/Email-0b1023?style=for-the-badge&logo=gmail&logoColor=9fd8ff" alt="Email"></a> <a href="https://www.linkedin.com/in/nafew-azim-154310344"><img src="https://img.shields.io/badge/LinkedIn-0b1023?style=for-the-badge&logo=linkedin&logoColor=9fd8ff" alt="LinkedIn"></a> <a href="https://huggingface.co/nafew"><img src="https://img.shields.io/badge/Hugging%20Face-0b1023?style=for-the-badge&logo=huggingface&logoColor=9fd8ff" alt="Hugging Face"></a> <a href="https://www.kaggle.com/nafewazim"><img src="https://img.shields.io/badge/Kaggle-0b1023?style=for-the-badge&logo=kaggle&logoColor=9fd8ff" alt="Kaggle"></a> <img src="https://visitor-badge.laobi.icu/badge?page_id=NAFEW-AZIM.NAFEW-AZIM&left_color=%230b1023&right_color=%234b44ce" alt="Profile views">
 
 </div>
 
----
+<br>
 
-## 🚀 About Me
+## About
 
-I am a machine learning researcher working on **making large models smaller, faster and able to optimise themselves**. My work uses reinforcement learning to compress vision-language models, to steer multimodal models without retraining them, and to let LLM pipelines design their own prompts. I also work on privacy-preserving transformers.
+I am a machine learning researcher focused on **making large models smaller, faster and able to optimise themselves**. My work applies reinforcement learning to compress vision-language models, steers multimodal models without retraining them, and lets LLM pipelines design their own prompts. I also work on privacy-preserving transformers.
 
-- 🔬 **Research:** first-author publications at **ECCV**, **ACL (Industry)**, **EMNLP (Industry)** and **TMLR**
-- 📡 **Industry:** Network Intellect, User Experience Assurance at **Grameenphone** (2025 – present): predictive models for throughput, CDR forecasting and coverage blackspots that guide network investment
-- 🧪 **Labs:** Machine Learning Engineer at **Apurba-NSU R&D Lab** (2024 – 2025) and Deep Learning Engineer at **Machine Intelligence Lab** (2023 – 2025)
-- 🎓 **Study:** MSc (research) in Computer Science & Engineering, North South University
+Alongside research, I build production ML at **Grameenphone**, Bangladesh's largest mobile operator, and I am completing a research MSc at **North South University**.
 
-## 📄 Publications
+<table>
+<tr>
+<td align="center" width="25%"><h3>4</h3><sub>publications, including first-author papers at ECCV, ACL and EMNLP</sub></td>
+<td align="center" width="25%"><h3>3</h3><sub>papers at CORE A* venues</sub></td>
+<td align="center" width="25%"><h3>5</h3><sub>predictive models shipped at Grameenphone</sub></td>
+<td align="center" width="25%"><h3>3.79</h3><sub>BSc GPA, Magna Cum Laude</sub></td>
+</tr>
+</table>
+
+## Publications
 
 | Venue | Paper |
 |:---:|---|
-| <img src="https://img.shields.io/badge/ECCV-2026-5c4ee5?style=for-the-badge" alt="ECCV 2026"> | **KATANA: Knowledge-Aligned Topology-Aware Neural Agents for RL-Driven Vision-Language Model Compression**<br><sub>An LLM agent writes pruning programs, refined with GRPO: 2.8× faster inference at 70% sparsity, ahead of 16 baselines across four VLMs.</sub> · [Code](https://github.com/nafew-azim/KATANA) |
+| <img src="https://img.shields.io/badge/ECCV-2026-4b44ce?style=for-the-badge" alt="ECCV 2026"> | **KATANA: Knowledge-Aligned Topology-Aware Neural Agents for RL-Driven Vision-Language Model Compression**<br><sub>An LLM agent writes pruning programs, refined with GRPO: 2.8× faster inference at 70% sparsity, ahead of 16 baselines across four VLMs.</sub> |
 | <img src="https://img.shields.io/badge/ACL-2026%20Industry-2a6fdb?style=for-the-badge" alt="ACL 2026 Industry Track"> | **Adaptive Weighted Proxy Tuning: Efficient Gray-Box Steering for Image Captioning**<br><sub>Steers large multimodal models for image captioning without updating their weights.</sub> |
-| <img src="https://img.shields.io/badge/EMNLP-2025%20Industry-b31b1b?style=for-the-badge" alt="EMNLP 2025 Industry Track"> | **AutoDSPy: Automating Modular Prompt Design with Reinforcement Learning**<br><sub>An RL policy composes DSPy pipelines without hand-written prompts: 4.3% higher accuracy and 25% lower inference time on GSM8K and HotPotQA.</sub> · [Code](https://github.com/nafew-azim/AUTODSPy) |
-| <img src="https://img.shields.io/badge/TMLR-Journal-0f766e?style=for-the-badge" alt="TMLR"> | **STEALTH: Secure Transformer for Encrypted Alignment of Latent Text Embeddings**<br><sub>Privacy-preserving transformer that aligns text embeddings while they stay encrypted.</sub> |
+| <img src="https://img.shields.io/badge/EMNLP-2025%20Industry-b31b1b?style=for-the-badge" alt="EMNLP 2025 Industry Track"> | **AutoDSPy: Automating Modular Prompt Design with Reinforcement Learning**<br><sub>An RL policy composes DSPy pipelines without hand-written prompts: 4.3% higher accuracy and 25% lower inference time on GSM8K and HotPotQA.</sub> |
+| <img src="https://img.shields.io/badge/TMLR-Journal-0f766e?style=for-the-badge" alt="TMLR"> | **STEALTH: Secure Transformer for Encrypted Alignment of Latent Text Embeddings**<br><sub>A privacy-preserving transformer that aligns text embeddings while they stay encrypted.</sub> |
 
-## 🎮 GitHub Activity
+## Experience
 
-<img src="https://raw.githubusercontent.com/nafew-azim/nafew-azim/output/snake.svg" alt="Contribution snake" />
+| Role | Organisation | Period |
+|---|---|:---:|
+| **Network Intellect, User Experience Assurance**<br><sub>Predictive models for throughput, CDR forecasting and coverage blackspots that rank sites for network investment; automated executive dashboards.</sub> | Grameenphone Ltd | 2025 – present |
+| **Machine Learning Engineer**<br><sub>Built AutoDSPy and production pipelines combining computer vision and NLP for multilingual text.</sub> | Apurba-NSU R&D Lab | 2024 – 2025 |
+| **Deep Learning Engineer**<br><sub>Five research projects in deep learning; co-authored papers and technical reports.</sub> | Machine Intelligence Lab | 2023 – 2025 |
 
-## 🛰️ My Technology Arsenal
+## Selected projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/nafew-azim/MultiModal-Vision-Language-Model-Training"><b>Medical VLM Training</b></a><br>
+<sub>Fine-tunes PaliGemma, BLIP-2, Qwen-VL and Florence-2 for dermatology and radiology captioning with LoRA and 4-bit quantisation.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nafew-azim/paper-to-skill"><b>paper-to-skill</b></a><br>
+<sub>Turns arXiv papers into runnable agent skills: search, ingest, distil, synthesise.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/nafew-azim/DSPy-FRAMEWORKS-MIPRO-BETTER-TOGETHER"><b>DSPy: MIPRO &amp; BetterTogether</b></a><br>
+<sub>Joint instruction, example and fine-tuning optimisation for LLM programs.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nafew-azim/STOCK_PREDICTION_ANALYSIS"><b>Time-series forecasting</b></a><br>
+<sub>LightGBM and CatBoost compared with TFT, TCN and WaveNet on Forex data.</sub>
+</td>
+</tr>
+</table>
 
-### 🤖 Machine Learning & AI
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
+## Research interests
 
-### ☁️ Cloud & MLOps
-![AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-326ce5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+**Efficient AI** (pruning, quantisation, RL-driven compression) · **Vision-language models** (captioning, medical imaging) · **LLM optimisation** (prompt and pipeline search, RL fine-tuning) · **Privacy-preserving ML** (encrypted embeddings, secure transformers)
 
-### 📊 Data & Visualization
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
+## Technical skills
 
-### 🗄️ Databases & Big Data
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-FFFFFF?style=for-the-badge&logo=apachespark&logoColor=E35A16)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?&style=for-the-badge&logo=redis&logoColor=white)
+| Area | Tools |
+|---|---|
+| **Machine learning** | <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"> <img src="https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"> <img src="https://img.shields.io/badge/Hugging%20Face-161b22?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"> <img src="https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"> <img src="https://img.shields.io/badge/Pandas-161b22?style=flat-square&logo=pandas&logoColor=E70488" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy"> |
+| **Cloud & MLOps** | <img src="https://img.shields.io/badge/AWS-161b22?style=flat-square&logoColor=FF9900" alt="AWS"> <img src="https://img.shields.io/badge/Google%20Cloud-161b22?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud"> <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-161b22?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes"> <img src="https://img.shields.io/badge/MLflow-161b22?style=flat-square&logo=mlflow&logoColor=0194E2" alt="MLflow"> <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032" alt="Git"> |
+| **Data & visualisation** | <img src="https://img.shields.io/badge/Jupyter-161b22?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter"> <img src="https://img.shields.io/badge/Matplotlib-161b22?style=flat-square&logo=python&logoColor=11557C" alt="Matplotlib"> <img src="https://img.shields.io/badge/Plotly-161b22?style=flat-square&logo=plotly&logoColor=7A76FF" alt="Plotly"> <img src="https://img.shields.io/badge/Power%20BI-161b22?style=flat-square&logoColor=F2C811" alt="Power BI"> <img src="https://img.shields.io/badge/Tableau-161b22?style=flat-square&logoColor=E97627" alt="Tableau"> |
+| **Databases & big data** | <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"> <img src="https://img.shields.io/badge/Apache%20Spark-161b22?style=flat-square&logo=apachespark&logoColor=E25A1C" alt="Apache Spark"> <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"> |
 
-</div>
+## Education
 
-**Core Expertise:**
-- 🧠 **Deep Learning** - Neural networks, CNNs, RNNs, Transformers
-- 🗜️ **Efficient AI** - Pruning, quantisation and RL-driven model compression
-- 🔤 **Natural Language Processing** - LLMs, prompt optimisation, multilingual text processing
-- 👁️ **Computer Vision** - Vision-language models, image captioning, medical imaging
-- 🔒 **Privacy-Preserving ML** - Encrypted text embeddings and secure transformers
+| Degree | Institution | Year |
+|---|---|:---:|
+| **MSc in Computer Science & Engineering** (research) | North South University | In progress |
+| **BSc in Computer Science & Engineering**<br><sub>GPA 3.79 / 4.00 · Magna Cum Laude</sub> | North South University | 2025 |
 
-### 🏗️ Development & Tools
-- **Languages:** Python, SQL
-- **Frameworks:** PyTorch, TensorFlow, Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn
-- **Databases:** SQL, NoSQL
-- **Version Control:** Git, GitHub
-
-## 🎓 Education
-
-**Master of Science in Computer Science and Engineering** (research)  
-*North South University* | `In progress`
-
-**Bachelor of Science in Computer Science and Engineering**  
-*North South University* | `2022 - 2025` | GPA 3.79 / 4.00, Magna Cum Laude
-
-**Specialized Coursework:**
-- Artificial Intelligence & Machine Learning
-- Deep Learning Algorithms
-- Database Systems & Data Structures
-- Advanced Algorithms & Cryptography
-
-## 📊 GitHub Statistics
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nafew-azim&show_icons=true&hide_border=true&theme=tokyonight&count_private=true&disable_animations=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nafew-azim&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&hide=jupyter%20notebook,html,css&disable_animations=true"/>
-</div>
-
-## 🤝 Contact
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nafewazim101@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nafew-azim-154310344)
-[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/nafew)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white)](https://www.kaggle.com/nafewazim)
-
-## 🎯 Currently Working On
-
-- 🔬 **Reinforcement learning frameworks** for LLM and VLM optimisation
-- 🗜️ **Efficient multimodal models** that run on real infrastructure
-- 🏥 **Healthcare AI**, including medical image captioning
-- 📖 **Research publications** on model compression and automated prompt design
-
----
+## GitHub
 
 <div align="center">
-  <strong>Open to PhD positions and research collaborations.</strong><br>
-  <sub>Feel free to explore my repositories and reach out.</sub>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nafew-azim&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&disable_animations=true&bg_color=0b1023&title_color=9fd8ff&text_color=c9d4ff&icon_color=7c5cff&hide_border=true" alt="Top languages">
+<img height="165" src="https://streak-stats.demolab.com?user=nafew-azim&background=0b1023&ring=7c5cff&fire=9fd8ff&currStreakLabel=9fd8ff&sideLabels=9fd8ff&currStreakNum=ffffff&sideNums=ffffff&dates=8b95c9&stroke=1f2547&hide_border=true&disable_animations=true" alt="Contribution streak">
+
+<img src="https://raw.githubusercontent.com/nafew-azim/nafew-azim/output/snake.svg" width="100%" alt="Contribution snake">
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1023,50:4b44ce,100:00d4ff&height=110&section=footer" width="100%" alt="">
