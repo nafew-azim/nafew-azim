@@ -46,11 +46,11 @@ I am a machine learning researcher focused on **making large models smaller, fas
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/nafew-azim/ML_MAVERICKS_DATASET_ROAD_ACCIDENT_ANALYSIS"><b>ML Mavericks: Road Accident Prediction</b></a><br>
+<a href="https://github.com/nafew-azim/road-accident-outcome-prediction"><b>Road Accident Outcome Prediction</b></a><br>
 <sub>Predicts injury type and patient status from emergency response data, with ensemble models tuned by grid search and k-fold validation.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/nafew-azim/ML_MAVERICKS_DATASET_AIRBNB_ANALYSIS"><b>ML Mavericks: Airbnb Analysis</b></a><br>
+<a href="https://github.com/nafew-azim/airbnb-listing-analysis"><b>Airbnb Listing Analysis</b></a><br>
 <sub>Pricing, demand and location analysis of Airbnb listings, with benchmarked and tuned classification models.</sub>
 </td>
 </tr>
