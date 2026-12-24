@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=9FD8FF&center=true&vCenter=true&width=720&height=44&lines=RL-driven+compression+of+vision-language+models;Gray-box+steering+of+multimodal+models;LLM+pipelines+that+design+their+own+prompts;Privacy-preserving+transformers" alt="Research areas">
 
-<a href="mailto:nafewazim101@gmail.com"><img src="https://img.shields.io/badge/Email-0b1023?style=for-the-badge&logo=gmail&logoColor=9fd8ff" alt="Email"></a> <a href="https://www.linkedin.com/in/nafew-azim-154310344"><img src="https://img.shields.io/badge/LinkedIn-0b1023?style=for-the-badge&logo=linkedin&logoColor=9fd8ff" alt="LinkedIn"></a> <a href="https://huggingface.co/nafew"><img src="https://img.shields.io/badge/Hugging%20Face-0b1023?style=for-the-badge&logo=huggingface&logoColor=9fd8ff" alt="Hugging Face"></a> <a href="https://www.kaggle.com/nafewazim"><img src="https://img.shields.io/badge/Kaggle-0b1023?style=for-the-badge&logo=kaggle&logoColor=9fd8ff" alt="Kaggle"></a> <img src="https://visitor-badge.laobi.icu/badge?page_id=NAFEW-AZIM.NAFEW-AZIM&left_color=%230b1023&right_color=%234b44ce" alt="Profile views">
+<a href="mailto:nafewazim101@gmail.com"><img src="https://img.shields.io/badge/Email-0b1023?style=for-the-badge&logo=gmail&logoColor=9fd8ff" alt="Email"></a> <a href="https://www.linkedin.com/in/nafew-azim-154310344"><img src="https://img.shields.io/badge/LinkedIn-0b1023?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iIzlmZDhmZiIvPjx0ZXh0IHg9IjEyIiB5PSIxNy41IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsSGVsdmV0aWNhLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMwYjEwMjMiPmluPC90ZXh0Pjwvc3ZnPg==" alt="LinkedIn"></a> <a href="https://huggingface.co/nafew"><img src="https://img.shields.io/badge/Hugging%20Face-0b1023?style=for-the-badge&logo=huggingface&logoColor=9fd8ff" alt="Hugging Face"></a> <a href="https://www.kaggle.com/nafewazim"><img src="https://img.shields.io/badge/Kaggle-0b1023?style=for-the-badge&logo=kaggle&logoColor=9fd8ff" alt="Kaggle"></a>
 
 </div>
 
@@ -46,21 +46,15 @@ Alongside research, I build production ML at **Grameenphone**, Bangladesh's larg
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/nafew-azim/MultiModal-Vision-Language-Model-Training"><b>Medical VLM Training</b></a><br>
 <sub>Fine-tunes PaliGemma, BLIP-2, Qwen-VL and Florence-2 for dermatology and radiology captioning with LoRA and 4-bit quantisation.</sub>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/nafew-azim/paper-to-skill"><b>paper-to-skill</b></a><br>
-<sub>Turns arXiv papers into runnable agent skills: search, ingest, distil, synthesise.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/nafew-azim/DSPy-FRAMEWORKS-MIPRO-BETTER-TOGETHER"><b>DSPy: MIPRO &amp; BetterTogether</b></a><br>
 <sub>Joint instruction, example and fine-tuning optimisation for LLM programs.</sub>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/nafew-azim/STOCK_PREDICTION_ANALYSIS"><b>Time-series forecasting</b></a><br>
 <sub>LightGBM and CatBoost compared with TFT, TCN and WaveNet on Forex data.</sub>
 </td>
@@ -94,6 +88,10 @@ Alongside research, I build production ML at **Grameenphone**, Bangladesh's larg
 <img height="165" src="https://streak-stats.demolab.com?user=nafew-azim&background=0b1023&ring=7c5cff&fire=9fd8ff&currStreakLabel=9fd8ff&sideLabels=9fd8ff&currStreakNum=ffffff&sideNums=ffffff&dates=8b95c9&stroke=1f2547&hide_border=true&disable_animations=true" alt="Contribution streak">
 
 <img src="https://raw.githubusercontent.com/nafew-azim/nafew-azim/output/snake.svg" width="100%" alt="Contribution snake">
+
+<br>
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=NAFEW-AZIM.NAFEW-AZIM&left_color=%230b1023&right_color=%234b44ce&left_text=Profile%20views" alt="Profile views">
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1023,50:4b44ce,100:00d4ff&height=110&section=footer" width="100%" alt="">
