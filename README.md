@@ -14,8 +14,6 @@
 
 I am a machine learning researcher focused on **making large models smaller, faster and able to optimise themselves**. My work applies reinforcement learning to compress vision-language models, steers multimodal models without retraining them, and lets LLM pipelines design their own prompts. I also work on privacy-preserving transformers.
 
-Alongside research, I build production ML at **Grameenphone**, Bangladesh's largest mobile operator, and I am completing a research MSc at **North South University**.
-
 <table>
 <tr>
 <td align="center" width="25%"><h3>4</h3><sub>publications, including first-author papers at ECCV, ACL and EMNLP</sub></td>
