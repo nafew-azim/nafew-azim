@@ -32,29 +32,27 @@ I am a machine learning researcher focused on **making large models smaller, fas
 | <img src="https://img.shields.io/badge/EMNLP-2025%20Industry-b31b1b?style=for-the-badge" alt="EMNLP 2025 Industry Track"> | **AutoDSPy: Automating Modular Prompt Design with Reinforcement Learning**<br><sub>An RL policy composes DSPy pipelines without hand-written prompts: 4.3% higher accuracy and 25% lower inference time on GSM8K and HotPotQA.</sub> |
 | <img src="https://img.shields.io/badge/TMLR-Journal-0f766e?style=for-the-badge" alt="TMLR"> | **STEALTH: Secure Transformer for Encrypted Alignment of Latent Text Embeddings**<br><sub>A privacy-preserving transformer that aligns text embeddings while they stay encrypted.</sub> |
 
-## Experience
-
-| Role | Organisation | Period |
-|---|---|:---:|
-| **Network Intellect, User Experience Assurance**<br><sub>Predictive models for throughput, CDR forecasting and coverage blackspots that rank sites for network investment; automated executive dashboards.</sub> | Grameenphone Ltd | 2025 – present |
-| **Machine Learning Engineer**<br><sub>Built AutoDSPy and production pipelines combining computer vision and NLP for multilingual text.</sub> | Apurba-NSU R&D Lab | 2024 – 2025 |
-| **Deep Learning Engineer**<br><sub>Five research projects in deep learning; co-authored papers and technical reports.</sub> | Machine Intelligence Lab | 2023 – 2025 |
-
 ## Selected projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/nafew-azim/MultiModal-Vision-Language-Model-Training"><b>Medical VLM Training</b></a><br>
 <sub>Fine-tunes PaliGemma, BLIP-2, Qwen-VL and Florence-2 for dermatology and radiology captioning with LoRA and 4-bit quantisation.</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/nafew-azim/DSPy-FRAMEWORKS-MIPRO-BETTER-TOGETHER"><b>DSPy: MIPRO &amp; BetterTogether</b></a><br>
 <sub>Joint instruction, example and fine-tuning optimisation for LLM programs.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/nafew-azim/STOCK_PREDICTION_ANALYSIS"><b>Time-series forecasting</b></a><br>
-<sub>LightGBM and CatBoost compared with TFT, TCN and WaveNet on Forex data.</sub>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/nafew-azim/ML_MAVERICKS_DATASET_ROAD_ACCIDENT_ANALYSIS"><b>ML Mavericks: Road Accident Prediction</b></a><br>
+<sub>Predicts injury type and patient status from emergency response data, with ensemble models tuned by grid search and k-fold validation.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/nafew-azim/ML_MAVERICKS_DATASET_AIRBNB_ANALYSIS"><b>ML Mavericks: Airbnb Analysis</b></a><br>
+<sub>Pricing, demand and location analysis of Airbnb listings, with benchmarked and tuned classification models.</sub>
 </td>
 </tr>
 </table>
