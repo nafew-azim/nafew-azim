@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1023"/><stop offset="0.55" stop-color="#151a3d"/><stop offset="1" stop-color="#0b2233"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#7c5cff" stop-opacity=".12"/><stop offset=".6" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#00d4ff" stop-opacity=".45"/></linearGradient>
+    <linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#4b44ce" stop-opacity=".3"/><stop offset="1" stop-color="#00d4ff" stop-opacity=".35"/></linearGradient>
+    <clipPath id="c"><rect width="1200" height="120" rx="22"/></clipPath>
+    <style>
+      .a{animation:s 16s ease-in-out infinite alternate}
+      .b{animation:s 22s ease-in-out infinite alternate-reverse}
+      @keyframes s{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+      @media (prefers-reduced-motion:reduce){.a,.b{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="120" fill="url(#bg)"/>
+    <path class="a" fill="url(#w1)" d="M0 74C160 34 320 34 480 66S800 104 960 66 1240 34 1330 58V120H0Z"/>
+    <path class="b" fill="url(#w2)" d="M0 92C180 112 330 62 520 80S860 116 1040 82 1260 70 1330 84V120H0Z"/>
+  </g>
+</svg>

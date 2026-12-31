@@ -67,15 +67,6 @@ I am a machine learning researcher focused on **making large models smaller, fas
 |---|---|:---:|
 | **BSc in Computer Science & Engineering**<br><sub>Magna Cum Laude</sub> | North South University | 2025 |
 
-## GitHub activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/nafew-azim/nafew-azim/output/snake.svg" width="100%" alt="Contribution snake">
-
 <br>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=NAFEW-AZIM.NAFEW-AZIM&left_color=%230b1023&right_color=%234b44ce&left_text=Profile%20views" alt="Profile views">
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1023,50:4b44ce,100:00d4ff&height=110&section=footer" width="100%" alt="">
+<img src="assets/footer.svg" width="100%" alt="">
